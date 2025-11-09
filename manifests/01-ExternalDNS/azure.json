@@ -1,0 +1,7 @@
+{
+  "tenantId": "c81f465b-99f9-42d3-a169-<redacted>",
+  "subscriptionId": "82808767-144c-4c66-a320-<redacted>",
+  "resourceGroup": "customs-dns-rg", 
+  "useManagedIdentityExtension": true,
+  "userAssignedIdentityID": "404b0cc1-ba04-4933-bcea-<redacted>"
+}
